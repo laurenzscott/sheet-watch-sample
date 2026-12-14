@@ -1,13 +1,13 @@
 LAST RUN - USGS earthquakes M2.5+, last 24 hours
 
-run at (UTC)     2026-12-13 21:59 UTC
+run at (UTC)     2026-12-14 14:36 UTC
 status           ok
-rows in source   49
-new rows         38
+rows in source   39
+new rows         29
 e-mail           written
-note             outbox/2026-12-13T2159Z.eml
+note             outbox/2026-12-14T1436Z.eml
 
 SINCE THE FIRST RUN
-runs             156 (156 ok, 0 needing a check)
-new rows         2768 reported, 155 e-mail(s) written or sent
+runs             157 (157 ok, 0 needing a check)
+new rows         2797 reported, 156 e-mail(s) written or sent
 first run (UTC)  2026-10-18 21:01 UTC
