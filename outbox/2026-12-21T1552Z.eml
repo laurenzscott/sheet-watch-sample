@@ -1,0 +1,81 @@
+Subject: 12 new rows in USGS earthquakes M2.5+, last 24 hours
+To: you@example.com
+From: sheet-watch@example.com
+Date: Mon, 21 Dec 2026 15:52:32 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8341570407189095776=="
+
+--===============8341570407189095776==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+12 new rows in USGS earthquakes M2.5+, last 24 hours since the last check (2026-12-21 05:57 UTC).
+
+time                      mag   place
+2026-12-21T14:17:56.806Z  3.1   20 km N of Petersville, Alaska
+2026-12-21T14:00:29.800Z  3.03  1 km N of Magas Arriba, Puerto Rico
+2026-12-21T13:45:04.001Z  4.1   53 km WNW of Lebu, Chile
+2026-12-21T13:35:09.859Z  4.2   56 km WNW of Lebu, Chile
+2026-12-21T13:31:46.475Z  3.1   21 km WNW of Anchor Point, Alaska
+2026-12-21T13:15:54.068Z  4.5   20 km SE of Ōfunato, Japan
+2026-12-21T12:40:37.432Z  5.3   32 km ESE of Erciş, Turkey
+2026-12-21T08:16:51.392Z  2.8   7 km S of Houston, Alaska
+2026-12-21T07:34:50.315Z  3.7   8 km SSE of Houston, Alaska
+2026-12-21T07:23:11.957Z  5     8 km NE of La Cocha, Argentina
+2026-12-21T06:15:31.825Z  2.5   58 km NW of Eureka Roadhouse, Alaska
+2026-12-21T05:03:48.916Z  4.3   162 km SE of Attu Station, Alaska
+
+The full rows are attached as new-rows.csv.
+Every run, with or without new rows, is listed in data/run-log.csv.
+
+--===============8341570407189095776==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="new-rows.csv"
+MIME-Version: 1.0
+
+dGltZSxsYXRpdHVkZSxsb25naXR1ZGUsZGVwdGgsbWFnLG1hZ1R5cGUsbnN0LGdhcCxkbWluLHJt
+cyxuZXQsaWQsdXBkYXRlZCxwbGFjZSx0eXBlLGhvcml6b250YWxFcnJvcixkZXB0aEVycm9yLG1h
+Z0Vycm9yLG1hZ05zdCxzdGF0dXMsbG9jYXRpb25Tb3VyY2UsbWFnU291cmNlCjIwMjYtMTItMjFU
+MTQ6MTc6NTYuODA2Wiw2Mi42NzYsLTE1MC43NzIsODIuNywzLjEsbWwsMTE3LDU2LDAuMiwxLjEs
+YWssYWthMjAyNnpleWpicywyMDI2LTEyLTIxVDE0OjIyOjEyLjk3MVosIjIwIGttIE4gb2YgUGV0
+ZXJzdmlsbGUsIEFsYXNrYSIsZWFydGhxdWFrZSwyLDIuNDYxOCwwLjIsODMsYXV0b21hdGljLGFr
+LGFrCjIwMjYtMTItMjFUMTQ6MDA6MjkuODAwWiwxOC4wMjk4MzMzMzMzMzMsLTY2Ljc3MDgzMzMz
+MzMzMywxMy44OCwzLjAzLG1kLDI0LDEyMiwwLjAyMTk5LDAuMyxwcixwcjcxNTQxOTk4LDIwMjYt
+MTItMjFUMTU6NTE6MDQuMDQwWiwiMSBrbSBOIG9mIE1hZ2FzIEFycmliYSwgUHVlcnRvIFJpY28i
+LGVhcnRocXVha2UsMC41LDAuMzUsMC4xNjY5NTAwMjIyODgwNCwxNCxyZXZpZXdlZCxwcixwcgoy
+MDI2LTEyLTIxVDEzOjQ1OjA0LjAwMVosLTM3LjQwNjYsLTc0LjE5NzIsMTAsNC4xLG1iLDIzLDE5
+NSwxLjUyMSwwLjc2LHVzLHVzNzAwMHU3bHcsMjAyNi0xMi0yMVQxNTo0NzoxMC4wNDBaLCI1MyBr
+bSBXTlcgb2YgTGVidSwgQ2hpbGUiLGVhcnRocXVha2UsNy43LDEuOTgyLDAuMjYsNCxyZXZpZXdl
+ZCx1cyx1cwoyMDI2LTEyLTIxVDEzOjM1OjA5Ljg1OVosLTM3LjM0OSwtNzQuMjAyLDEwLDQuMixt
+YiwzOSwxMzMsMS41NzUsMC43LHVzLHVzNzAwMHU3bHUsMjAyNi0xMi0yMVQxNTozOToyOS4wNDBa
+LCI1NiBrbSBXTlcgb2YgTGVidSwgQ2hpbGUiLGVhcnRocXVha2UsNy41NCwxLjkzNSwwLjE4Niw4
+LHJldmlld2VkLHVzLHVzCjIwMjYtMTItMjFUMTM6MzE6NDYuNDc1Wiw1OS44NzIsLTE1Mi4xNjYs
+ODkuMiwzLjEsbWwsMTMyLDg1LDAuNSwwLjgsYWssYWthMjAyNnpld3ZibSwyMDI2LTEyLTIxVDE1
+OjMyOjE4LjA0MFosIjIxIGttIFdOVyBvZiBBbmNob3IgUG9pbnQsIEFsYXNrYSIsZWFydGhxdWFr
+ZSwyLjIsMS42NjM2LDAuMiw5MixhdXRvbWF0aWMsYWssYWsKMjAyNi0xMi0yMVQxMzoxNTo1NC4w
+NjhaLDM4Ljk1OTYsMTQxLjkwNzQsNTYuNjgyLDQuNSxtYiwxOSwxOTAsMS45NDEsMC45Nix1cyx1
+czcwMDB1N2xyLDIwMjYtMTItMjFUMTU6Mjc6MjMuMDQwWiwiMjAga20gU0Ugb2YgxYxmdW5hdG8s
+IEphcGFuIixlYXJ0aHF1YWtlLDEwLjE0LDExLjI4MiwwLjIwNCw3LHJldmlld2VkLHVzLHVzCjIw
+MjYtMTItMjFUMTI6NDA6MzcuNDMyWiwzOC44NjYsNDMuNjc2NiwxMCw1LjMsbWIsNzQsNTgsMC43
+MzUsMC44OCx1cyx1czcwMDB1N2xnLDIwMjYtMTItMjFUMTM6MTc6MTkuMDQwWiwiMzIga20gRVNF
+IG9mIEVyY2nFnywgVHVya2V5IixlYXJ0aHF1YWtlLDYuMzMsMS44NzMsMC4wNTEsMTMwLHJldmll
+d2VkLHVzLHVzCjIwMjYtMTItMjFUMDg6MTY6NTEuMzkyWiw2MS41NjIsLTE0OS44MDcsNTguNCwy
+LjgsbWwsOTgsNDksMC41LDAuNyxhayxha2EyMDI2emVtaHpuLDIwMjYtMTItMjFUMTA6NTY6MDcu
+NjE1WiwiNyBrbSBTIG9mIEhvdXN0b24sIEFsYXNrYSIsZWFydGhxdWFrZSwyLjMsMy4xNTYyLDAu
+Miw2NixhdXRvbWF0aWMsYWssYWsKMjAyNi0xMi0yMVQwNzozNDo1MC4zMTVaLDYxLjU1NCwtMTQ5
+Ljc3MSw1NC4xLDMuNyxtbCwxNzYsMzIsMC4xLDEsYWssYWthMjAyNnpla3hueiwyMDI2LTEyLTIx
+VDE1OjUxOjA3Ljk5MFosIjgga20gU1NFIG9mIEhvdXN0b24sIEFsYXNrYSIsZWFydGhxdWFrZSwx
+LjksMS42NTYyLDAuMiwxMjcscmV2aWV3ZWQsYWssYWsKMjAyNi0xMi0yMVQwNzoyMzoxMS45NTda
+LC0yNy43MTQzLC02NS41MzI1LDEwLDUsbWIsMTA5LDU3LDQuMjk3LDAuODksdXMsdXM3MDAwdTdr
+YiwyMDI2LTEyLTIxVDA4OjU5OjA4LjY5M1osIjgga20gTkUgb2YgTGEgQ29jaGEsIEFyZ2VudGlu
+YSIsZWFydGhxdWFrZSw3LjQ3LDEuODYzLDAuMDM2LDI0NCxyZXZpZXdlZCx1cyx1cwoyMDI2LTEy
+LTIxVDA2OjE1OjMxLjgyNVosNjIuMzM4LC0xNDcuODg1LDEsMi41LG1sLDcyLDE3LDAuMywxLGFr
+LGFrYTIwMjZ6ZWlndXIsMjAyNi0xMi0yMVQwNjoyNDowMy40OTdaLCI1OCBrbSBOVyBvZiBFdXJl
+a2EgUm9hZGhvdXNlLCBBbGFza2EiLGVhcnRocXVha2UsMiwxLjY5MDYsMC4yLDUwLGF1dG9tYXRp
+YyxhayxhawoyMDI2LTEyLTIxVDA1OjAzOjQ4LjkxNlosNTEuNzY1NSwxNzQuNzg0NSwzNSw0LjMs
+bWIsOTksMTEzLDIuMzU1LDAuNTMsdXMsdXM3MDAwdTdqZCwyMDI2LTEyLTIxVDEwOjA1OjA1LjA0
+MFosIjE2MiBrbSBTRSBvZiBBdHR1IFN0YXRpb24sIEFsYXNrYSIsZWFydGhxdWFrZSwxMS4wNCwx
+LjkyNCwwLjA1Nyw4NyxyZXZpZXdlZCx1cyx1cwo=
+
+--===============8341570407189095776==--
