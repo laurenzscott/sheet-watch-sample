@@ -1,10 +1,10 @@
 {
  "source": "USGS earthquakes M2.5+, last 24 hours",
  "first_run_utc": "2026-10-18 21:01 UTC",
- "last_run_utc": "2026-12-21 15:52 UTC",
- "runs": 174,
- "runs_ok": 174,
+ "last_run_utc": "2026-12-22 00:52 UTC",
+ "runs": 175,
+ "runs_ok": 175,
  "runs_needing_a_check": 0,
- "new_rows_reported": 3107,
- "emails": 173
+ "new_rows_reported": 3127,
+ "emails": 174
 }
