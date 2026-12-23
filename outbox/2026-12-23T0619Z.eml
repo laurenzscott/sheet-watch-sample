@@ -1,0 +1,69 @@
+Subject: 9 new rows in USGS earthquakes M2.5+, last 24 hours
+To: you@example.com
+From: sheet-watch@example.com
+Date: Wed, 23 Dec 2026 06:19:15 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2713086632875294208=="
+
+--===============2713086632875294208==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+9 new rows in USGS earthquakes M2.5+, last 24 hours since the last check (2026-12-22 23:23 UTC).
+
+time                      mag   place
+2026-12-23T05:42:25.886Z  2.6   44 km WSW of Cantwell, Alaska
+2026-12-23T05:31:30.730Z  2.7   29 km SSE of Denali National Park, Alaska
+2026-12-23T04:33:19.589Z  2.5   49 km SSE of Glacier View, Alaska
+2026-12-23T03:07:58.243Z  4.2   Bonin Islands, Japan region
+2026-12-23T01:49:18.050Z  2.67  16 km NW of Pinnacles, CA
+2026-12-23T01:01:26.942Z  2.7   90 km NNW of Aleneva, Alaska
+2026-12-23T00:45:13.918Z  4.7   7 km SE of El Cacao, Panama
+2026-12-23T00:05:05.160Z  4.7   62 km NW of Abra Pampa, Argentina
+2026-12-22T23:23:33.440Z  3.74  3 km NE of San Ramon, CA
+
+The full rows are attached as new-rows.csv.
+Every run, with or without new rows, is listed in data/run-log.csv.
+
+--===============2713086632875294208==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="new-rows.csv"
+MIME-Version: 1.0
+
+dGltZSxsYXRpdHVkZSxsb25naXR1ZGUsZGVwdGgsbWFnLG1hZ1R5cGUsbnN0LGdhcCxkbWluLHJt
+cyxuZXQsaWQsdXBkYXRlZCxwbGFjZSx0eXBlLGhvcml6b250YWxFcnJvcixkZXB0aEVycm9yLG1h
+Z0Vycm9yLG1hZ05zdCxzdGF0dXMsbG9jYXRpb25Tb3VyY2UsbWFnU291cmNlCjIwMjYtMTItMjNU
+MDU6NDI6MjUuODg2Wiw2My4yNDEsLTE0OS43NzksODcuNywyLjYsbWwsNTIsMTAwLDAuNCwwLjgs
+YWssYWthMjAyNnpoemVyeCwyMDI2LTEyLTIzVDA1OjQ1OjIzLjE1N1osIjQ0IGttIFdTVyBvZiBD
+YW50d2VsbCwgQWxhc2thIixlYXJ0aHF1YWtlLDMuNSwzLjE0MjgsMC4yLDI2LGF1dG9tYXRpYyxh
+ayxhawoyMDI2LTEyLTIzVDA1OjMxOjMwLjczMFosNjMuMjkxLC0xNTEuNTI1LDExLjgsMi43LG1s
+LDM2LDgwLDAuMywwLjksYWssYWthMjAyNnpoeXZ0dSwyMDI2LTEyLTIzVDA1OjM1OjEyLjk0OFos
+IjI5IGttIFNTRSBvZiBEZW5hbGkgTmF0aW9uYWwgUGFyaywgQWxhc2thIixlYXJ0aHF1YWtlLDMu
+NSwyLjUwMzgsMC4yLDI0LGF1dG9tYXRpYyxhayxhawoyMDI2LTEyLTIzVDA0OjMzOjE5LjU4OVos
+NjEuMzgxLC0xNDcuNDA5LDE3LjYsMi41LG1sLDU1LDU2LDAuNCwwLjgsYWssYWthMjAyNnpod3hn
+ZywyMDI2LTEyLTIzVDA0OjM1OjQyLjI5MlosIjQ5IGttIFNTRSBvZiBHbGFjaWVyIFZpZXcsIEFs
+YXNrYSIsZWFydGhxdWFrZSwyLjEsMS4zMjUxLDAuMiwzMCxhdXRvbWF0aWMsYWssYWsKMjAyNi0x
+Mi0yM1QwMzowNzo1OC4yNDNaLDI3Ljg5MTgsMTM5LjcyMjQsNDY3LjI0NSw0LjIsbWIsNDMsMTE2
+LDcuNjg3LDAuOTMsdXMsdXM3MDAwdTgwciwyMDI2LTEyLTIzVDA0OjIxOjM5LjA0MFosIkJvbmlu
+IElzbGFuZHMsIEphcGFuIHJlZ2lvbiIsZWFydGhxdWFrZSwxMy40NSw5LjI0NCwwLjA5MiwzMyxy
+ZXZpZXdlZCx1cyx1cwoyMDI2LTEyLTIzVDAxOjQ5OjE4LjA1MFosMzYuNjI5NTAxMzQyNzczLC0x
+MjEuMjc1NDk3NDM2NTIsNi4xMTk5OTk4ODU1NTkxLDIuNjcsbWQsNjAsMjYsMC4wMzY1OSwwLjI1
+LG5jLG5jNzU0ODI0OTEsMjAyNi0xMi0yM1QwMjoxNzo0MS4xMjlaLCIxNiBrbSBOVyBvZiBQaW5u
+YWNsZXMsIENBIixlYXJ0aHF1YWtlLDAuMjksMC44ODk5OTk5ODYsMC4xNCw2OCxhdXRvbWF0aWMs
+bmMsbmMKMjAyNi0xMi0yM1QwMTowMToyNi45NDJaLDU4Ljc3NiwtMTUzLjY1OSw1LDIuNyxtbCw1
+OCw1NSwwLjIsMC44LGFrLGFrYTIwMjZ6aHB2cHcsMjAyNi0xMi0yM1QwMjowNDoyOC4wNDBaLCI5
+MCBrbSBOTlcgb2YgQWxlbmV2YSwgQWxhc2thIixlYXJ0aHF1YWtlLDIuNywsMC4xLDM3LGF1dG9t
+YXRpYyxhayxhawoyMDI2LTEyLTIzVDAwOjQ1OjEzLjkxOFosNy40MDYsLTgwLjM1NzIsMTAsNC43
+LG1iLDI3LDE1MCwxLjgyMywwLjkzLHVzLHVzNzAwMHU4MDQsMjAyNi0xMi0yM1QwNToyMToxMi4w
+NDBaLCI3IGttIFNFIG9mIEVsIENhY2FvLCBQYW5hbWEiLGVhcnRocXVha2UsNy42MSwxLjk0Niww
+LjEyMywyMCxyZXZpZXdlZCx1cyx1cwoyMDI2LTEyLTIzVDAwOjA1OjA1LjE2MFosLTIyLjM2NjEs
+LTY2LjE2OTEsMjY2LjY3OSw0LjcsbWIsMzEsMTE3LDEuOTQ2LDAuOCx1cyx1czcwMDB1N3p2LDIw
+MjYtMTItMjNUMDU6MDg6NDYuMDQwWiwiNjIga20gTlcgb2YgQWJyYSBQYW1wYSwgQXJnZW50aW5h
+IixlYXJ0aHF1YWtlLDkuNTksOC4zMTEsMC4xMTUsMjMscmV2aWV3ZWQsdXMsdXMKMjAyNi0xMi0y
+MlQyMzoyMzozMy40NDBaLDM3Ljc5MzE2NzExNDI1OCwtMTIxLjk1MzMzMDk5MzY1LDkuMTQwMDAw
+MzQzMzIyOCwzLjc0LG13LDEwMywzMiwwLjAxOTAyLDAuMTUsbmMsbmM3NTQ4MjIxNiwyMDI2LTEy
+LTIzVDA2OjA4OjQzLjQ5M1osIjMga20gTkUgb2YgU2FuIFJhbW9uLCBDQSIsZWFydGhxdWFrZSww
+LjE1LDAuMzMwMDAwMDEzLCw3LHJldmlld2VkLG5jLG5jCg==
+
+--===============2713086632875294208==--
