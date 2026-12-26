@@ -1,0 +1,64 @@
+Subject: 8 new rows in USGS earthquakes M2.5+, last 24 hours
+To: you@example.com
+From: sheet-watch@example.com
+Date: Sat, 26 Dec 2026 13:33:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============9145504752259001445=="
+
+--===============9145504752259001445==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+8 new rows in USGS earthquakes M2.5+, last 24 hours since the last check (2026-12-26 06:20 UTC).
+
+time                      mag   place
+2026-12-26T11:10:57.620Z  2.79  88 km SSW of Alberto Oviedo Mota, B.C., MX
+2026-12-26T10:10:51.160Z  3.7   2 km SSE of Ridgely, Tennessee
+2026-12-26T08:58:07.116Z  5.1   0 km WNW of Yunjin, China
+2026-12-26T08:56:05.974Z  4.6   49 km NNE of Chamba, India
+2026-12-26T07:41:39.381Z  4.9   Mid-Indian Ridge
+2026-12-26T07:17:48.280Z  4.4   20 km SSW of Púcuro, Panama
+2026-12-26T06:38:28.144Z  2.5   68 km SSW of False Pass, Alaska
+2026-12-26T05:05:02.791Z  4.6   183 km SE of Gizo, Solomon Islands
+
+The full rows are attached as new-rows.csv.
+Every run, with or without new rows, is listed in data/run-log.csv.
+
+--===============9145504752259001445==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="new-rows.csv"
+MIME-Version: 1.0
+
+dGltZSxsYXRpdHVkZSxsb25naXR1ZGUsZGVwdGgsbWFnLG1hZ1R5cGUsbnN0LGdhcCxkbWluLHJt
+cyxuZXQsaWQsdXBkYXRlZCxwbGFjZSx0eXBlLGhvcml6b250YWxFcnJvcixkZXB0aEVycm9yLG1h
+Z0Vycm9yLG1hZ05zdCxzdGF0dXMsbG9jYXRpb25Tb3VyY2UsbWFnU291cmNlCjIwMjYtMTItMjZU
+MTE6MTA6NTcuNjIwWiwzMS40ODgsLTExNS41MDE2Nyw3LjI3LDIuNzksbWwsMTIsMTIxLDAuMjU5
+OCwwLjI3LGNpLGNpNDEzODA3MDMsMjAyNi0xMi0yNlQxMToxNDozMS44NTJaLCI4OCBrbSBTU1cg
+b2YgQWxiZXJ0byBPdmllZG8gTW90YSwgQi5DLiwgTVgiLGVhcnRocXVha2UsMC41Miw3LjEsMC4x
+MywyNixhdXRvbWF0aWMsY2ksY2kKMjAyNi0xMi0yNlQxMDoxMDo1MS4xNjBaLDM2LjI0MzgzMzMz
+MzMzMywtODkuNDc3ODMzMzMzMzMzLDkuOTEsMy43LG1kLDYxLDMzLDAuMDI5NDMsMC4xOSxubSxu
+bTYwNjI5NzM2LDIwMjYtMTItMjZUMTM6MzE6MDIuODEyWiwiMiBrbSBTU0Ugb2YgUmlkZ2VseSwg
+VGVubmVzc2VlIixlYXJ0aHF1YWtlLDAuMjcsMC4zNCwsMCxyZXZpZXdlZCxubSxubQoyMDI2LTEy
+LTI2VDA4OjU4OjA3LjExNlosMjkuMDg0MywxMDUuNjM2OSwxMCw1LjEsbWIsNjAsNDgsNy4wNDQs
+MC42LHVzLHVzNzAwMHU4bXEsMjAyNi0xMi0yNlQwOTozNDoxMC40MTdaLCIwIGttIFdOVyBvZiBZ
+dW5qaW4sIENoaW5hIixlYXJ0aHF1YWtlLDkuNDYsMS44NzcsMC4wNzYsNTYscmV2aWV3ZWQsdXMs
+dXMKMjAyNi0xMi0yNlQwODo1NjowNS45NzRaLDMyLjkzNjUsNzYuNDA1NSwyMS44NDMsNC42LG1i
+LDM0LDIxMSwyLjcyMiwwLjY4LHVzLHVzNzAwMHU4bW4sMjAyNi0xMi0yNlQwOTozMjoyMi4wNDBa
+LCI0OSBrbSBOTkUgb2YgQ2hhbWJhLCBJbmRpYSIsZWFydGhxdWFrZSwxMi4wMSw4LjY4NywwLjEw
+OSwyNSxyZXZpZXdlZCx1cyx1cwoyMDI2LTEyLTI2VDA3OjQxOjM5LjM4MVosLTI4LjU5ODIsNzQu
+MzEyNSwxMCw0LjksbWIsMzksODUsNDQuNjgsMC4zNyx1cyx1czcwMDB1OG1pLDIwMjYtMTItMjZU
+MDg6MDg6MzYuMDQwWixNaWQtSW5kaWFuIFJpZGdlLGVhcnRocXVha2UsMTQuNTQsMS44ODEsMC4w
+OTksMzIscmV2aWV3ZWQsdXMsdXMKMjAyNi0xMi0yNlQwNzoxNzo0OC4yODBaLDcuODE2NiwtNzcu
+NTc0NywzMi40NTksNC40LG1iLDI4LDEwOSwxLjU3OSwwLjc4LHVzLHVzNzAwMHU4bWcsMjAyNi0x
+Mi0yNlQwODo1NDoyOC4wNDBaLCIyMCBrbSBTU1cgb2YgUMO6Y3VybywgUGFuYW1hIixlYXJ0aHF1
+YWtlLDUuMjIsNS44MTUsMC4xMjYsMTgscmV2aWV3ZWQsdXMsdXMKMjAyNi0xMi0yNlQwNjozODoy
+OC4xNDRaLDU0LjI2NywtMTYzLjczNiw3Mi41LDIuNSxtbCwyOCwyMDcsMC40LDAuMyxhayxha2Ey
+MDI2em5wZG5rLDIwMjYtMTItMjZUMDc6MDE6MDAuNDAxWiwiNjgga20gU1NXIG9mIEZhbHNlIFBh
+c3MsIEFsYXNrYSIsZWFydGhxdWFrZSwxNy43LDYuOTk2LDAuMiwxOSxyZXZpZXdlZCxhayxhawoy
+MDI2LTEyLTI2VDA1OjA1OjAyLjc5MVosLTkuMjgzMiwxNTguMDE4MSwxMCw0LjYsbWIsMTcsODIs
+MS45MTMsMC4yMix1cyx1czcwMDB1OGx5LDIwMjYtMTItMjZUMDc6MTk6MjMuMDQwWiwiMTgzIGtt
+IFNFIG9mIEdpem8sIFNvbG9tb24gSXNsYW5kcyIsZWFydGhxdWFrZSw5Ljg2LDEuOTEzLDAuMTQx
+LDE1LHJldmlld2VkLHVzLHVzCg==
+
+--===============9145504752259001445==--
