@@ -1,0 +1,69 @@
+Subject: 9 new rows in USGS earthquakes M2.5+, last 24 hours
+To: you@example.com
+From: sheet-watch@example.com
+Date: Sat, 26 Dec 2026 22:09:58 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2713970589201517516=="
+
+--===============2713970589201517516==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+9 new rows in USGS earthquakes M2.5+, last 24 hours since the last check (2026-12-26 13:33 UTC).
+
+time                      mag   place
+2026-12-26T21:29:20.884Z  5.3   South Sandwich Islands region
+2026-12-26T21:29:02.098Z  2.5   90 km W of Akhiok, Alaska
+2026-12-26T21:08:37.510Z  5.5   190 km SSE of Baubau, Indonesia
+2026-12-26T18:25:25.844Z  2.8   29 km E of Honaunau-Napoopoo, Hawaii
+2026-12-26T16:26:08.098Z  2.6   82 km NNW of Aleneva, Alaska
+2026-12-26T15:39:56.180Z  3.06  59 km SE of Boca de Yuma, Dominican Republic
+2026-12-26T15:37:12.938Z  2.9   78 km SSE of Port Graham, Alaska
+2026-12-26T14:57:32.650Z  5     77 km WNW of Diego de Almagro, Chile
+2026-12-26T14:39:12.260Z  2.79  16 km NW of Pinnacles, CA
+
+The full rows are attached as new-rows.csv.
+Every run, with or without new rows, is listed in data/run-log.csv.
+
+--===============2713970589201517516==
+Content-Type: text/csv
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="new-rows.csv"
+MIME-Version: 1.0
+
+dGltZSxsYXRpdHVkZSxsb25naXR1ZGUsZGVwdGgsbWFnLG1hZ1R5cGUsbnN0LGdhcCxkbWluLHJt
+cyxuZXQsaWQsdXBkYXRlZCxwbGFjZSx0eXBlLGhvcml6b250YWxFcnJvcixkZXB0aEVycm9yLG1h
+Z0Vycm9yLG1hZ05zdCxzdGF0dXMsbG9jYXRpb25Tb3VyY2UsbWFnU291cmNlCjIwMjYtMTItMjZU
+MjE6Mjk6MjAuODg0WiwtNTguNzA3MiwtMjUuNTMyOCwxMTYuNjA2LDUuMyxtYiwzOSw4NSw3LjUw
+NywwLjc5LHVzLHVzNzAwMHU4cHYsMjAyNi0xMi0yNlQyMTo0MDozMi4wNDBaLFNvdXRoIFNhbmR3
+aWNoIElzbGFuZHMgcmVnaW9uLGVhcnRocXVha2UsMTIuNjYsOC45NjMsMC4wNzQsNjEscmV2aWV3
+ZWQsdXMsdXMKMjAyNi0xMi0yNlQyMToyOTowMi4wOThaLDU2Ljg0MywtMTU1LjY0NiwwLjIsMi41
+LG1sLDM4LDE5MSwwLjksMC43LGFrLGFrYTIwMjZ6b3N2cmssMjAyNi0xMi0yNlQyMTozMToyMi40
+NThaLCI5MCBrbSBXIG9mIEFraGlvaywgQWxhc2thIixlYXJ0aHF1YWtlLDYuOCwzLDAuMSwyNSxh
+dXRvbWF0aWMsYWssYWsKMjAyNi0xMi0yNlQyMTowODozNy41MTBaLC02Ljk1MzcsMTIzLjQ2NjIs
+NjM5LjQzMyw1LjUsbXd3LDMzLDk2LDQuMTY4LDAuODksdXMsdXM3MDAwdThwZiwyMDI2LTEyLTI2
+VDIxOjI1OjI4LjQzM1osIjE5MCBrbSBTU0Ugb2YgQmF1YmF1LCBJbmRvbmVzaWEiLGVhcnRocXVh
+a2UsMTIuNDcsMTIuODA0LDAuMTAzLDkscmV2aWV3ZWQsdXMsdXMKMjAyNi0xMi0yNlQxODoyNToy
+NS44NDRaLDE5LjQ3MTMsLTE1NS41ODc0LDMyLjc1NywyLjgsbWwsMjEsODAsMC4wNjUsMC42Mix1
+cyx1czcwMDB1OHA1LDIwMjYtMTItMjZUMTk6MTM6NDIuMDQwWiwiMjkga20gRSBvZiBIb25hdW5h
+dS1OYXBvb3BvbywgSGF3YWlpIixlYXJ0aHF1YWtlLDUuMyw3LjQ4NCwwLjA1Nyw0MCxyZXZpZXdl
+ZCx1cyx1cwoyMDI2LTEyLTI2VDE2OjI2OjA4LjA5OFosNTguNzA0LC0xNTMuNiw3OS45LDIuNixt
+bCw5Nyw4MiwwLjIsMC42LGFrLGFrYTIwMjZ6b2lzdW4sMjAyNi0xMi0yNlQxOToyNzo0OC4wNDBa
+LCI4MiBrbSBOTlcgb2YgQWxlbmV2YSwgQWxhc2thIixlYXJ0aHF1YWtlLDMuNCwyLjMxODYsMC4y
+LDU1LGF1dG9tYXRpYyxhayxhawoyMDI2LTEyLTI2VDE1OjM5OjU2LjE4MFosMTcuOTkxNSwtNjgu
+MjE3ODMzMzMzMzMzLDYzLjEsMy4wNixtZCwxMiwyNTQsMC41NDI4LDAuMjYscHIscHI3MTU0MjI0
+MywyMDI2LTEyLTI2VDE5OjIzOjI1LjA0MFosIjU5IGttIFNFIG9mIEJvY2EgZGUgWXVtYSwgRG9t
+aW5pY2FuIFJlcHVibGljIixlYXJ0aHF1YWtlLDIuMywyLjc1LDAuMTA2MzE1OTU2NDY4NDgsMTAs
+cmV2aWV3ZWQscHIscHIKMjAyNi0xMi0yNlQxNTozNzoxMi45MzhaLDU4LjcxOCwtMTUxLjIyMiwx
+My41LDIuOSxtbCwxMDAsMTQxLDAuNiwwLjYsYWssYWthMjAyNnpvaGNxcCwyMDI2LTEyLTI2VDE5
+OjE2OjI2LjA0MFosIjc4IGttIFNTRSBvZiBQb3J0IEdyYWhhbSwgQWxhc2thIixlYXJ0aHF1YWtl
+LDMuNywzLjI0MywwLjEsNjQsYXV0b21hdGljLGFrLGFrCjIwMjYtMTItMjZUMTQ6NTc6MzIuNjUw
+WiwtMjYuMjQ4LC03MC44MDI4LDM0LjY3Niw1LG1iLDQ4LDEzOCwwLjIwOCwwLjg3LHVzLHVzNzAw
+MHU4bmwsMjAyNi0xMi0yNlQxNTo1NToxMC43NTdaLCI3NyBrbSBXTlcgb2YgRGllZ28gZGUgQWxt
+YWdybywgQ2hpbGUiLGVhcnRocXVha2UsMy40NCw1LjI0MSwwLjA2OCw2OSxyZXZpZXdlZCx1cyx1
+cwoyMDI2LTEyLTI2VDE0OjM5OjEyLjI2MFosMzYuNjMyNjY3NTQxNTA0LC0xMjEuMjcyMzMxMjM3
+NzksNy41MTk5OTk5ODA5MjY1LDIuNzksbWQsNjAsMjcsMC4wNzMxOSwwLjIzLG5jLG5jNzU0ODQz
+ODEsMjAyNi0xMi0yNlQxNjoxMzozNC4wNTlaLCIxNiBrbSBOVyBvZiBQaW5uYWNsZXMsIENBIixl
+YXJ0aHF1YWtlLDAuMjgsMC45OTAwMDAwMSwwLjE1LDY5LGF1dG9tYXRpYyxuYyxuYwo=
+
+--===============2713970589201517516==--
