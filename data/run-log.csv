@@ -196,3 +196,4 @@ run_at_utc,status,rows_in_source,new_rows,email,note
 2026-12-30 06:54 UTC,ok,41,16,written,outbox/2026-12-30T0654Z.eml
 2026-12-30 19:45 UTC,ok,50,34,written,outbox/2026-12-30T1945Z.eml
 2026-12-31 06:57 UTC,ok,72,40,written,outbox/2026-12-31T0657Z.eml
+2026-12-31 20:01 UTC,ok,57,27,written,outbox/2026-12-31T2001Z.eml
